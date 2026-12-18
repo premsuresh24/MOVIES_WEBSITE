@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Max Files7</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+
+  <link rel="icon" type="image/png" href="images/icon.png" />
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <nav>
+        <div class="logo">Max <span>Files7</span></div>
+
+        <!-- Mobile Menu Button -->
+        <button class="menuToggle" id="menuToggle" aria-label="Open Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Navigation -->
+        <ul id="navMenu">
+          <li>
+            <a href="#">Home</a>
+          </li>
+
+          <li>
+            <a href="#trending">Movies</a>
+          </li>
+
+          <li>
+            <a href="#favorites">Favorites</a>
+          </li>
+
+          <li>
+            <a href="#trending">Trending</a>
+          </li>
+
+          <li>
+            <a href="#Tele">Telegram</a>
+          </li>
+
+          <li>
+            <a href="#About">About</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+      <p class="tag">🎬 MAX FILES</p>
+
+      <h1>
+        World's Largest
+        <br />
+        Telegram Movie Library
+      </h1>
+
+      <p class="subText">Search over 300,000+ Movies</p>
+
+      <div class="searchBox">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search Movies Here..."
+        />
+
+        <button id="searchBtn">Search</button>
+
+        <div id="suggestions"></div>
+      </div>
+
+      <div class="heroButtons">
+        <button>Search Movies</button>
+
+        <button onclick="window.open('https://t.me/Max_Files77', '_blank')">
+          Join Telegram
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= SEARCH RESULTS ================= -->
+
+    <section id="searchResults" class="searchResults"></section>
+
+    <!-- ================= MOVIE DETAILS ================= -->
+
+    <div id="movieResult"></div>
+
+    <!-- ================= TRENDING ================= -->
+
+    <section id="trending">
+      <h2 class="sectionTitle">🔥 Trending Movies</h2>
+
+      <div class="movieContainer"></div>
+    </section>
+
+    <!-- ================= FAVORITES ================= -->
+
+    <section id="favorites">
+      <h2 class="sectionTitle">❤️ Favorite Movies</h2>
+
+      <div class="favoriteContainer"></div>
+    </section>
+
+    <section class="telegramPage">
+      <div class="telegramHero">
+        <span class="sectionBadge" id="Tele">📢 MAX FILES TELEGRAM</span>
+
+        <h1>
+          Your Movies.<br />
+          <span>One Telegram Away.</span>
+        </h1>
+
+        <p>
+          Get instant access to our Telegram movie library. Search movies, find
+          available files, and get them directly through our Telegram bot.
+        </p>
+
+        <div class="telegramButtons">
+          <a
+            href="https://t.me/AutoFilter777bot"
+            target="_blank"
+            class="telegramPrimary"
+          >
+            🤖 Open Movie Bot
+          </a>
+
+          <a
+            href="https://t.me/Max_Files77"
+            target="_blank"
+            class="telegramSecondary"
+          >
+            📢 Join Updates
+          </a>
+        </div>
+      </div>
+
+      <div class="telegramFeatures">
+        <div class="telegramFeatureCard">
+          <div class="featureIcon">🔎</div>
+          <h3>Search Movies</h3>
+          <p>
+            Search for your favorite movies and series directly through our
+            Telegram bot.
+          </p>
+        </div>
+
+        <div class="telegramFeatureCard">
+          <div class="featureIcon">⚡</div>
+          <h3>Fast Results</h3>
+          <p>
+            Get movie search results quickly with our optimized Telegram search
+            system.
+          </p>
+        </div>
+
+        <div class="telegramFeatureCard">
+          <div class="featureIcon">📥</div>
+          <h3>Easy Access</h3>
+          <p>Find available files and access them directly from Telegram.</p>
+        </div>
+      </div>
+
+      <div class="telegramSteps">
+        <h2>How It Works</h2>
+
+        <div class="stepsContainer">
+          <div class="step">
+            <span>01</span>
+            <h3>Open the Bot</h3>
+            <p>Open our official Telegram movie bot.</p>
+          </div>
+
+          <div class="step">
+            <span>02</span>
+            <h3>Search a Movie</h3>
+            <p>Enter the movie or series name.</p>
+          </div>
+
+          <div class="step">
+            <span>03</span>
+            <h3>Get Results</h3>
+            <p>Browse the available movie files.</p>
+          </div>
+
+          <div class="step">
+            <span>04</span>
+            <h3>Get Your File</h3>
+            <p>Select the required file from the results.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aboutPage">
+      <div class="aboutHero">
+        <span class="sectionBadge" id="About">🎬 ABOUT MAX FILES 7</span>
+
+        <h1>
+          Entertainment
+          <span>Made Simple.</span>
+        </h1>
+
+        <p>
+          Max Files 7 is a movie discovery platform designed to make finding
+          movies and accessing our Telegram movie library simple, fast, and
+          convenient.
+        </p>
+      </div>
+
+      <div class="aboutContent">
+        <div class="aboutCard aboutStory">
+          <span class="aboutNumber">01</span>
+
+          <h2>Our Story</h2>
+
+          <p>
+            Max Files 7 was created with one simple idea: make movie discovery
+            easier.
+          </p>
+
+          <p>
+            Instead of searching through multiple places, users can discover
+            movies through our website and continue their search through
+            Telegram.
+          </p>
+        </div>
+
+        <div class="aboutCard">
+          <span class="aboutNumber">02</span>
+
+          <h2>What We Do</h2>
+
+          <p>
+            Our platform provides a simple interface for discovering movies,
+            exploring movie details, saving favorites, and connecting with our
+            Telegram movie library.
+          </p>
+        </div>
+
+        <div class="aboutCard">
+          <span class="aboutNumber">03</span>
+
+          <h2>Our Goal</h2>
+
+          <p>
+            Our goal is to create a fast, clean, and user-friendly movie
+            discovery experience that works smoothly across devices.
+          </p>
+        </div>
+      </div>
+
+      <div class="aboutValues">
+        <h2>Why Max Files 7?</h2>
+
+        <div class="valuesGrid">
+          <div class="valueCard">
+            <span>⚡</span>
+            <h3>Fast</h3>
+            <p>Quickly search and discover movies without unnecessary steps.</p>
+          </div>
+
+          <div class="valueCard">
+            <span>🎯</span>
+            <h3>Simple</h3>
+            <p>
+              A clean interface designed to keep movie discovery
+              straightforward.
+            </p>
+          </div>
+
+          <div class="valueCard">
+            <span>📱</span>
+            <h3>Connected</h3>
+            <p>
+              Easily continue your movie journey through our Telegram platform.
+            </p>
+          </div>
+
+          <div class="valueCard">
+            <span>💜</span>
+            <h3>Community</h3>
+            <p>
+              Built around a growing community of movie lovers and Telegram
+              users.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="aboutCTA">
+        <h2>Ready to Explore?</h2>
+
+        <p>
+          Discover your next movie and connect with Max Files 7 on Telegram.
+        </p>
+
+        <div class="aboutButtons">
+          <a href="index.html"> 🎬 Explore Movies </a>
+
+          <a href="https://t.me/AutoFilter777bot" target="_blank">
+            🤖 Open Telegram Bot
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <h2>Max <span>Files7</span></h2>
+
+      <p>
+        Discover new releases, hidden gems, and timeless sagas all in one place.
+      </p>
+
+      <p>Made with 💜 by Prem</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
